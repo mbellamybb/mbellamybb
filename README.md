@@ -1,58 +1,47 @@
-# Hi 👋🏾, I'm Michael Bellamy
+# Hi, I'm Michael Bellamy
 
-### Solutions Consultant | Analytics Strategy & Enablement
+### Data & AI Strategy | Analytics Governance & Enablement
 
-I design and build governed analytics systems that turn data into trusted, decision-ready products.
+Solutions Consultant at The Information Lab US, working at the intersection of business strategy, data, and technology.
 
-My work spans the analytics stack, from data transformation and metric governance through self-service BI, reporting automation, and stakeholder enablement.
+I build and explore trusted data foundations, scalable analytics systems, and applied AI solutions that support business decisions and operational performance.
 
-## What I Work On
+## Areas of Focus
 
-- **Analytics Architecture** – scalable BI frameworks, semantic models, and reusable delivery patterns
-- **Data Transformation** – SQL, dbt, Databricks, and analytics-ready data models
-- **Analytics Governance** – metric definitions, certification, documentation, and quality controls
-- **Business Intelligence** – Tableau, executive reporting, KPI systems, and self-service analytics
-- **Automation** – Python, Tableau Prep, Alteryx, and workflow automation
-- **Analytics Enablement** – documentation, training, adoption, and operating models
+- **Data & AI Strategy:** Business alignment, solution design, and use case prioritization.
+- **Governance & Trust:** Metric definitions, semantic foundations, data quality, and responsible AI.
+- **Analytics Engineering:** Data transformation, modeling, testing, and reusable delivery patterns.
+- **Applied AI:** Conversational analytics, intelligent automation, and agent evaluation.
+- **Enablement:** Documentation, knowledge transfer, and sustainable adoption.
 
-## Technical Stack
+## Technology & Tools
 
-**Data & Transformation**  
-SQL · Databricks · dbt · Snowflake · Amazon Athena · Python
+| Domain | Technologies |
+|---|---|
+| Data & Analytics | Databricks, SQL, dbt, Snowflake |
+| Programming | Python |
+| Business Intelligence | Tableau, Power BI |
+| Applied AI | Databricks AI/BI Genie, LLMs |
+| Automation | Alteryx, Tableau Prep, Power Automate |
+| Development | Git, GitHub, VS Code |
 
-**Business Intelligence**  
-Tableau Desktop · Tableau Cloud · Tableau Server · Power BI
+## Current Exploration
 
-**Data Preparation & Automation**  
-Tableau Prep · Alteryx · Power Automate
+My current learning and experimentation focus on:
 
-**Delivery & Collaboration**  
-Git · GitHub · Jira · Confluence · Agile/Scrum
+- Governed enterprise AI and context engineering
+- Semantic foundations for conversational analytics
+- AI-assisted business workflows
+- Agent reliability and evaluation
+- Reusable, platform-agnostic AI skills
 
-## Featured Work
+## Projects & Labs
 
-My projects focus on practical analytics problems such as:
+Explore my technical projects, applied AI prototypes, and analytics experiments on my [professional website](https://www.mbellamybb.com/portfolio).
 
-- governed KPI and metric systems
-- analytics engineering and data transformation
-- self-service analytics architecture
-- executive and operational decision support
-- analytics automation
-- conversational and AI-assisted analytics
+## Connect
 
-## Current Focus
-
-I'm currently expanding my work across **Databricks, dbt, SQL, and analytics engineering**, with particular interest in how governed data and semantic foundations support trustworthy BI and AI-driven analytics.
-
-## Writing & Portfolio
-
-🌐 **Portfolio:** mbellamybb.com  
-📊 **Tableau Public:** public.tableau.com/app/profile/mbellamybb  
-✍🏾 **Writing:** mbellamybb.com/blog  
-💼 **LinkedIn:** linkedin.com/in/mbellamybb
-
-## About My Approach
-
-I approach analytics as a system rather than a collection of dashboards.
-
-That means considering the data model, metric definitions, governance, user experience, operating model, and adoption together. The goal is not simply to deliver reporting, but to build analytics capabilities that teams can trust, maintain, and use independently.
+- [Professional Website](https://www.mbellamybb.com/)
+- [LinkedIn](https://www.linkedin.com/in/mbellamybb/)
+- [Articles & Insights](https://www.mbellamybb.com/blog)
+- [Tableau Public](https://public.tableau.com/app/profile/mbellamybb)
